@@ -16,4 +16,9 @@ COPY typersteel.py .
 
 ENV PYTHONUNBUFFERED=1
 
+RUN groupadd --system app && \
+    useradd --system --gid app --no-create-home app
+
+USER app
+
 CMD ["python", "typersteel.py", "Stanislav"]
