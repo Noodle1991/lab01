@@ -1,4 +1,3 @@
-a="Hello"
-b="appsec"
-c="world"
-print(a+" "+b+" "+c)
+a=input("Enter your name: ")
+b="Hello appsec world from @"
+print(b+a)
