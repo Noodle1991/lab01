@@ -1,0 +1,6 @@
+FROM python:3.11-alpine
+WORKDIR /app
+COPY --chmod=644 app.py .
+ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1
+USER 10001:10001
+CMD ["python", "app.py"]

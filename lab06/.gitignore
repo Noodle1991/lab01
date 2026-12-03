@@ -1,0 +1,7 @@
+venv/
+.venv/
+secrets/
+audit_reports/
+.env
+__pycache__/
+*.pyc
