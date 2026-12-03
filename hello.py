@@ -1,6 +1,6 @@
 import typer
 
-# ещкере
+# надо жить дружно
 def main(
     name: str,
     lastname: str = typer.Option("", help="Фамилия пользователя."),
