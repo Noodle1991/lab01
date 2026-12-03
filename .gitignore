@@ -4,3 +4,9 @@ __pycache__/
 *.pyc
 .DS_Store
 .env
+nmapres*.txt
+nmapres*.xml
+nmapres*.html
+
+
+
