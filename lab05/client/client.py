@@ -1,20 +1,15 @@
-import sys
-import time
-
+import socket
 import requests
 
+server = "server"
+url = f"http://{server}:8000/api"
 
-def colorful_print(text):
-    colors = ["\033[91m", "\033[92m", "\033[93m", "\033[94m", "\033[95m"]
-    reset = "\033[0m"
-    for i, char in enumerate(text):
-        color = colors[i % len(colors)]
-        sys.stdout.write(color + char + reset)
-        sys.stdout.flush()
-        time.sleep(0.2)
-    print()
+print("Server:", server)
+print("IP:", socket.gethostbyname(server))
 
+response = requests.get(url, timeout=10)
+response.raise_for_status()
 
-if __name__ == "__main__":
-    response = requests.get("http://server:8000/")  # nosec B113
-    colorful_print(response.text)
+print("HTTP status:", response.status_code)
+print("Message:", response.json()["message"])
+

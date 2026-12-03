@@ -7,7 +7,13 @@ WORKDIR /app
 COPY --from=builder /wheels /wheels 
 COPY requirements.txt .
 RUN pip install --no-index --find-links=/wheels -r requirements.txt
-COPY client.py .
+COPY --chmod=644 client.py .
 
 ENV PYTHONUNBUFFERED=1
+
+RUN groupadd --system app && \
+    useradd --system --gid app --no-create-home app
+
+USER app
+
 CMD ["python", "client.py"]
