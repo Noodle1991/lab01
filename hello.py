@@ -1,6 +1,6 @@
 import typer
 
-
+# гучи
 def main(
     name: str,
     lastname: str = typer.Option("", help="Фамилия пользователя."),
