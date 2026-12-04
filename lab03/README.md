@@ -1,3 +1,7 @@
+ПДФ Lab3_фотожабы.pdf содержит Фотофиксацию выполнения лабораторной  
+
+
+
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-214478)
