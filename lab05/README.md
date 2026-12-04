@@ -1,3 +1,6 @@
+ПДФ Lab1_фотокарточки.pdf содержит Фотофиксацию выполнения лабораторной  
+
+
 # Лабораторная 5 - Docker
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
