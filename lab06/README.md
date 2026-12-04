@@ -1,3 +1,7 @@
+ПДФ Lab6_фотокарточки.pdf содержит Фотофиксацию выполнения лабораторной  
+
+
+
 # Лаб. 06 · Аудит безопасности Docker
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
